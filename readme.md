@@ -1,55 +1,37 @@
-🤖 Automação de Cadastro Web com Python
-Este projeto é um script de automação (RPA) desenvolvido em Python que lê dados de uma planilha e os insere automaticamente em um formulário web, simulando ações humanas.
+# 🤖 Automação de Preenchimento Web com Python
 
-📝 Índice
-Sobre o Projeto
+![Python](https://img.shields.io/badge/Python-3.9%2B-blue?style=for-the-badge&logo=python)
+![Pandas](https://img.shields.io/badge/Pandas-2.0%2B-yellow?style=for-the-badge&logo=pandas)
+![PyAutoGUI](https://img.shields.io/badge/PyAutoGUI-0.9%2B-red?style=for-the-badge)
 
-✨ Funcionalidades
+> Um script de automação para ler dados de uma planilha e inseri-los sequencialmente em um formulário web, eliminando a necessidade de digitação manual e repetitiva.
 
-🛠️ Tecnologias Utilizadas
+---
 
-🚀 Como Executar o Projeto
+## 📝 Índice
 
-Pré-requisitos
+- [Sobre o Projeto](#-sobre-o-projeto)
+- [✨ Principais Funcionalidades](#-principais-funcionalidades)
+- [🛠️ Tecnologias Utilizadas](#️-tecnologias-utilizadas)
 
-Instalação
+## 📖 Sobre o Projeto
 
-Configuração
+Este projeto foi desenvolvido para automatizar o processo de transferência de informações de uma tabela (Excel/CSV) para um sistema web. A automação simula ações humanas como cliques e digitação para preencher campos de formulário, linha por linha, de forma rápida e precisa.
 
-Execução
+O objetivo principal é otimizar o tempo e reduzir erros humanos em tarefas de cadastro ou atualização de dados em massa.
 
-📄 Licença
+## ✨ Principais Funcionalidades
 
-📧 Contato
+-   **Leitura de Dados:** Utiliza a biblioteca `Pandas` para ler e processar dados de arquivos `.xlsx` ou `.csv`.
+-   **Automação de GUI:** Controla o mouse e o teclado com `PyAutoGUI` para navegar e interagir com qualquer site ou sistema desktop.
+-   **Pausas Inteligentes:** Usa a biblioteca `time` para gerenciar pausas estratégicas, garantindo que a página web carregue completamente antes de cada ação.
+-   **Loop de Execução:** Itera sobre cada linha da planilha, repetindo o processo de preenchimento até a conclusão dos dados.
 
-📖 Sobre o Projeto
-A ideia para este projeto surgiu da necessidade de otimizar tarefas de cadastro repetitivas, onde um grande volume de dados precisava ser transferido de uma planilha (Excel ou CSV) para um sistema online. O processo manual, além de demorado, era altamente suscetível a erros de digitação.
+## 🛠️ Tecnologias Utilizadas
 
-Este script automatiza todo o fluxo: ele abre a planilha, lê cada linha de dados e, em seguida, preenche os campos correspondentes em um formulário web, clicando em botões e pressionando teclas como um usuário real faria.
+-   **[Python](https://www.python.org/)**: Linguagem de programação base.
+-   **[Pandas](https://pandas.pydata.org/)**: Para leitura e manipulação eficiente dos dados da planilha.
+-   **[PyAutoGUI](https://pyautogui.readthedocs.io/en/latest/)**: Para automação da interface gráfica do usuário (GUI).
+-   **[Time](https://docs.python.org/3/library/time.html)**: Para controle de pausas e esperas.
 
-O objetivo é demonstrar o poder do Python para automação de processos (RPA), economizando tempo e garantindo a precisão dos dados inseridos.
-
-✨ Funcionalidades
-[x] Leitura de dados de arquivos Excel (.xlsx) ou CSV (.csv).
-
-[x] Preenchimento automático de formulários em qualquer site.
-
-[x] Simulação de ações humanas como cliques, digitação e atalhos de teclado.
-
-[x] Pausas inteligentes para aguardar o carregamento de páginas e elementos, tornando a automação mais estável.
-
-🛠️ Tecnologias Utilizadas
-Este projeto foi construído utilizando as seguintes tecnologias:
-
-Python: Linguagem de programação principal.
-
-Pandas: Para leitura e manipulação dos dados da planilha.
-
-PyAutoGUI: Para controlar o mouse e o teclado e automatizar a interface gráfica.
-
-📧 Contato
-[Seu Nome]
-
-LinkedIn: https://www.linkedin.com/in/enricoputtini/
-
-Email: rico.set06@gmail.com
+Feito com ❤️ por Enrico Puttini
